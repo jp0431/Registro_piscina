@@ -3,7 +3,7 @@ import pandas as pd
 import streamlit as st
 import datetime
 import pathlib
-#import plotly.express as px
+import plotly.express as px
 ARCHIVO = "data/registro_rutinas.csv"
 def leer_df(ruta):
     if ruta[len(ruta)-4:] == ".csv":
