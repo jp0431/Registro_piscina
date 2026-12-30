@@ -19,7 +19,7 @@ fechas = obtener_fechas_rutina(archivo)
 st.write("Selecciona la fecha para consultar las rutinas realizadas")
 fecha_seleccionada = st.selectbox("Selecciona una fecha", fechas, index=0, placeholder="Selecciona una fecha...")
 if fecha_seleccionada:
-    archivo = leer_df("data/registro_rutinas.csv")
+    archivo = leer_df(ARCHIVO)
     archivo_filtrado = archivo[archivo["Fecha"] == fecha_seleccionada]
     metros = archivo_filtrado["Metros"].sum()
     if not archivo_filtrado.empty:
