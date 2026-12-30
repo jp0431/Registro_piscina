@@ -1,4 +1,4 @@
-from utilities import *
+from src.utilities import *
 PISCINA = 25
 rutina_A = {"Rutina Tren Superior": {
     "Braza suave": 4, "Crol": 12, "Espalda": 6, "Crol ritmo moderado": 4, "Braza suave": 2}

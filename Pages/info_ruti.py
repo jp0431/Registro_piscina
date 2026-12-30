@@ -1,5 +1,5 @@
-from utilities import st, datetime
-from rutinas import obtener_rutinas, mostrar_rutina, registrar_rutina, st_agregar_tecnica, obtener_tecnicas
+from src.utilities import st
+from src.rutinas import obtener_rutinas, mostrar_rutina, registrar_rutina, st_agregar_tecnica, obtener_tecnicas
 from app import rutinas
 
 st.title("App gestión rutinas de natación")

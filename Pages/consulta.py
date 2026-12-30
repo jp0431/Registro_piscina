@@ -1,5 +1,5 @@
-from utilities import st, datetime, pd, leer_df
-from rutinas import obtener_rutinas, mostrar_rutina, registrar_rutina, st_agregar_tecnica, obtener_tecnicas, dict_rutinas
+from src.utilities import st, leer_df
+from src.rutinas import obtener_rutinas, mostrar_rutina, registrar_rutina, st_agregar_tecnica, obtener_tecnicas, dict_rutinas
 from app import rutinas
 
 def obtener_fechas_rutina(archivo):
