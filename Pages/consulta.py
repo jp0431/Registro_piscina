@@ -1,4 +1,4 @@
-from src.utilities import st, leer_df
+from src.utilities import st, leer_df, ARCHIVO
 from src.rutinas import obtener_rutinas, mostrar_rutina, registrar_rutina, st_agregar_tecnica, obtener_tecnicas, dict_rutinas
 from app import rutinas
 
@@ -14,12 +14,12 @@ def obtener_proxima_rutina(archivo):
     proxima_rutina_tecnicas = dict_rutinas[proxima_rutina][proxima_rutina]
     return proxima_rutina, proxima_rutina_tecnicas
 st.title("CONSULTA DE RUTINAS")
-archivo = leer_df("Data/registro_rutinas.csv")
+archivo = leer_df(ARCHIVO)
 fechas = obtener_fechas_rutina(archivo)
 st.write("Selecciona la fecha para consultar las rutinas realizadas")
 fecha_seleccionada = st.selectbox("Selecciona una fecha", fechas, index=0, placeholder="Selecciona una fecha...")
 if fecha_seleccionada:
-    archivo = leer_df("Data/registro_rutinas.csv")
+    archivo = leer_df("data/registro_rutinas.csv")
     archivo_filtrado = archivo[archivo["Fecha"] == fecha_seleccionada]
     metros = archivo_filtrado["Metros"].sum()
     if not archivo_filtrado.empty:

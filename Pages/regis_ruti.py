@@ -1,4 +1,4 @@
-from src.utilities import st, datetime
+from src.utilities import st, datetime, ARCHIVO
 from src.rutinas import obtener_rutinas, mostrar_rutina, registrar_rutina, st_agregar_tecnica, obtener_tecnicas
 from app import rutinas
 st.write("REGISTRAR RUTINA")

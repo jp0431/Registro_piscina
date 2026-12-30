@@ -53,7 +53,7 @@ def registrar_rutina(rutina, fecha, tecnicas, repeticiones, metros):
     for tecnica in zip(tecnicas, repeticiones, metros):
         resultado.append({"Fecha": fecha, "Rutina": rutina, "Técnica": tecnica[0], "Repeticiones": tecnica[1], "Metros": tecnica[2]})
     df_rutirna = pd.DataFrame(resultado)
-    df_rutirna.to_csv("Data/registro_rutinas.csv", index=False, sep =';', mode='a', header=not archivo.exists() or archivo.stat().st_size == 0)
+    df_rutirna.to_csv(ARCHIVO, index=False, sep =';', mode='a', header=not archivo.exists() or archivo.stat().st_size == 0)
     for key in list(st.session_state.keys()):
         if key.startswith(("rutina_", "tecnica_extra_", "repe_extra_")):
             del st.session_state[key]
