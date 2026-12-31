@@ -40,8 +40,8 @@ def mostrar_rutina(rutina, registrar=False):
             else:          
                 st.write(f"{tecnica}: {repeticiones} piscinas")
                 piscinas_registradas += repeticiones
-    st.write(f"Total de piscinas realizadas: {piscinas_registradas}")
-    st.write(f"Total de metros realizados: {piscinas_registradas * PISCINA} metros")           
+                st.write(f"Total de piscinas realizadas: {piscinas_registradas}")
+                st.write(f"Total de metros realizados: {piscinas_registradas * PISCINA} metros")           
     if rutina and registrar:
         return tecnicas_registradas, repeticiones_registradas
     else: return None, None      

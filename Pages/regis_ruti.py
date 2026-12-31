@@ -1,6 +1,7 @@
 from src.utilities import st, datetime, ARCHIVO
 from src.rutinas import obtener_rutinas, mostrar_rutina, registrar_rutina, st_agregar_tecnica, obtener_tecnicas
-from app import rutinas
+#from app import rutinas
+rutinas = obtener_rutinas()
 st.write("REGISTRAR RUTINA")
 fecha = st.date_input("Selecciona la fecha", datetime.date.today())
 
